@@ -18,3 +18,6 @@ Leonardo Depercia Romero - 31832091
 
 **Diagrama de Casos de Uso**
 https://media.discordapp.net/attachments/551818565674598420/551865667633283112/caso_de_usos.PNG?width=1381&height=677
+
+**Diagrama de Classe**
+https://media.discordapp.net/attachments/551818565674598420/551892194936619030/Diagrama_de_classe.png?width=988&height=677
