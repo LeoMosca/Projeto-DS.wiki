@@ -16,4 +16,4 @@ Leonardo Depercia Romero - 31832091
 * Emitir nota fiscal;
 * Pagar os fornecedores de serviço;
 
-**Diagrama de Casos de Uso** ✅
+**Diagrama de Casos de Uso** 
