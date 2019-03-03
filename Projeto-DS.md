@@ -17,3 +17,4 @@ Leonardo Depercia Romero - 31832091
 * Pagar os fornecedores de serviço;
 
 **Diagrama de Casos de Uso**
+https://media.discordapp.net/attachments/551818565674598420/551865667633283112/caso_de_usos.PNG?width=1381&height=677
