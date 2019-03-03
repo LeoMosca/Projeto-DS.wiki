@@ -1,4 +1,6 @@
-**Bem Vindo ao nosso Projeto de Desenvolvimento de Sistemas**
+# **Bem Vindo ao nosso Projeto de Desenvolvimento de Sistemas**
+Leonardo Mosca Almeida - 31831400    
+Leonardo Depercia Romero - 31832091
 
 **Objetivo do Projeto** - Criar uma plataforma na qual irá intermediar o cliente do prestador de serviços (ex: pintor, pedreiro, etc)
 
