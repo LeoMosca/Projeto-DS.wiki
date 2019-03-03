@@ -16,5 +16,5 @@ Leonardo Depercia Romero - 31832091
 * Emitir nota fiscal;
 * Pagar os fornecedores de serviço;
 
-**Diagrama de Casos de Uso**     ![Medusa](https://prnt.sc/mspig6)
+**Diagrama de Casos de Uso**
 
