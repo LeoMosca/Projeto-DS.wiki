@@ -13,3 +13,5 @@
 * Avisar ao cliente do andamento do serviço;
 * Emitir nota fiscal;
 * Pagar os fornecedores de serviço;
+
+**Diagrama de Casos de Uso**
