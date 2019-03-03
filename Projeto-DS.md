@@ -2,3 +2,14 @@
 
 **Objetivo do Projeto** - Criar uma plataforma na qual irá intermediar o cliente do prestador de serviços (ex: pintor, pedreiro, etc)
 
+**Principais funcionalidades**
+* Oferecer o serviço;
+* Negociar o serviço;
+* Procurar fornecedores de serviço;
+* Selecionar fornecedores de serviço;
+* Contratar fornecedores de serviço;
+* Planejar serviço;
+* Monitorar execução dos serviços específicos;
+* Avisar ao cliente do andamento do serviço;
+* Emitir nota fiscal;
+* Pagar os fornecedores de serviço;
